@@ -27,5 +27,5 @@ git clone https://github.com/andymccurdy/redis-py.git
 <pre>
 sudo aptitude install checkinstall
 cd redis-py/
-sudo checkinstall python setup.py install
+sudo checkinstall python3 setup.py install
 </pre>
