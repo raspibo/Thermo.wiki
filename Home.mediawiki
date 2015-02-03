@@ -11,3 +11,14 @@ sudo aptitude dist-upgrade
 </pre>
 
 === 2. Installazione pacchetti/programmi necessari ===
+
+==== 2.1 Clono i repository dei programmi utili ====
+<pre>
+mkdir git
+cd git
+git clone https://github.com/raspibo/ThermoRed.git
+git clone https://github.com/raspibo/ThermoRed.wiki.git
+git clone https://github.com/raspibo/CentRed.git
+git clone https://github.com/raspibo/CentRed.wiki.git
+</pre>
+
