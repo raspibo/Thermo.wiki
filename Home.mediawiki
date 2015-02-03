@@ -29,3 +29,8 @@ sudo aptitude install checkinstall
 cd redis-py/
 sudo checkinstall python3 setup.py install
 </pre>
+
+==== 2.3 Installazione web server ====
+<pre>
+sudo aptitude install nginx fcgiwrap
+</pre>
