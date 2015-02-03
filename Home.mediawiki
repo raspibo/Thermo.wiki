@@ -1,0 +1,13 @@
+Welcome to the Thermo wiki!
+
+== Operazioni preliminari ==
+
+=== 1. Configurazione/preparazione Raspberry Pi ===
+
+<pre>
+sudo raspi-config
+sudo aptitude update
+sudo aptitude dist-upgrade
+</pre>
+
+=== 2. Installazione pacchetti/programmi necessari ===
