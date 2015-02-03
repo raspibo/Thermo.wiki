@@ -20,5 +20,12 @@ git clone https://github.com/raspibo/ThermoRed.git
 git clone https://github.com/raspibo/ThermoRed.wiki.git
 git clone https://github.com/raspibo/CentRed.git
 git clone https://github.com/raspibo/CentRed.wiki.git
+git clone https://github.com/andymccurdy/redis-py.git
 </pre>
 
+==== 2.2 Installazione programmi utili ====
+<pre>
+sudo aptitude install checkinstall
+cd redis-py/
+sudo checkinstall python setup.py install
+</pre>
