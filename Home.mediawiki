@@ -114,3 +114,12 @@ e riavvio:
 <pre>
 sudo invoke-rc.d nginx restart
 </pre>
+
+==== 4.3. Errori script ====
+
+Ok. Siamo al bivio.
+
+Correggere gli script per il funzionamento con i files di configurazione (lettura/scrittura), oppure "svoltiamo" utilizzando un database (ovviamente sto` pensando a "redis", gia` usato in "centred") ?
+
+# Nella prima ipotesi, dovrebbe essere tutto semplice, ma rimarrebbe (forse) una struttura un po` rigida e difficilmente modificabile (?)
+# Nella seconda ipotesi, si dovrebbero semplificare tante cose, ma e` tutto, tutto, tutto .. da riscrivere (si salva poco)
