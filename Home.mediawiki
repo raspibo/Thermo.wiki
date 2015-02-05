@@ -102,6 +102,13 @@ Da un terminale mi collego in tunnel ssh (perche` "thermo" si trova fisicamente 
 <pre>
 ssh -L 8080:thermo:80 <USERNAME>@<NO-IP.REMOTE.HOST> -o ServerAliveInterval=60
 </pre>
-.. e ovviamente, nel brwoser digito: localhost:8080
+.. e ovviamente, nel browser digito: localhost:8080
 
-Manca qualcosa, .htaccess non e` rispettato e gli script vanno in errore.
+Modifico <tt>/etc/nginx/sites-available/thermo</tt>, aggiunto autenticazione:
+ # Auth
+ auth_basic "mysiteauth";
+ auth_basic_user_file /var/www/.htpasswd;
+e riavvio:
+<pre>
+sudo invoke-rc.d nginx restart
+</pre>
