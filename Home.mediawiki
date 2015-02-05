@@ -96,7 +96,7 @@ apt-get install aria2
 aria2c http://dygraphs.com/1.1.0/dygraph-combined.js
 </pre>
 
-==== 4.1. Faccio un test ===
+==== 4.1. Faccio un test ====
 
 Da un terminale mi collego in tunnel ssh (perche` "thermo" si trova fisicamente in un'altro luogo, in un'altra rete):
 <pre>
