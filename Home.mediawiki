@@ -102,7 +102,9 @@ Da un terminale mi collego in tunnel ssh (perche` "thermo" si trova fisicamente 
 <pre>
 ssh -L 8080:thermo:80 <USERNAME>@<NO-IP.REMOTE.HOST> -o ServerAliveInterval=60
 </pre>
-.. e ovviamente, nel browser digito: localhost:8080
+.. e ovviamente, nel browser digito "localhost:8080".
+
+==== 4.2. Correzione errori ====
 
 Modifico <tt>/etc/nginx/sites-available/thermo</tt>, aggiunto autenticazione:
  # Auth
