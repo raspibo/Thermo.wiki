@@ -34,3 +34,13 @@ sudo checkinstall python3 setup.py install
 <pre>
 sudo aptitude install nginx fcgiwrap
 </pre>
+
+===== 2.3.1 Configurazione web server =====
+
+'''Riferimenti:'''
+* http://wiki.nginx.org/Fcgiwrap
+* http://wiki.nginx.org/FcgiExample
+
+<pre>
+sudo cp /usr/share/doc/fcgiwrap/examples/nginx.conf /etc/nginx/fcgiwrap.conf
+</pre>
