@@ -80,4 +80,18 @@ git clone https://github.com/dave4th/Thermo.git
 
 Utilizzo "midnight commander" come root: <tt>sudo mc</tt> (durante la copia riassegnero` tutti i permessi a root e aggiungero il bit di eseguibile agli script in cgi-bin). Copiero` solamente i files ncessari (ovviamente), in sospeso mi rimane l'eseguibile principale "startred.py", sara` da modificare e probabilmente sara` meglio spostarlo, ma per ora lascio com'e`.
 
-ooops, ho trovato un'errore nel "git push" di CentRed ...
+Preparo anche il file ".htaccess":
+<pre>
+sudo su
+echo -n "thermo" >> /var/www/.htpassw
+echo -n ":" >> /var/www/.htpasswdd
+openssl passwd >> /var/www/.htpasswd
+</pre>
+
+Aggiungo il javascript per il grafico delle temperature (http://dygraphs.com):
+<pre>
+sudo su
+cd /var/www/
+apt-get install aria2
+aria2c http://dygraphs.com/1.1.0/dygraph-combined.js
+</pre>
