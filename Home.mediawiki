@@ -12,7 +12,7 @@ sudo aptitude dist-upgrade
 
 === 2. Installazione pacchetti/programmi necessari ===
 
-==== 2.1 Clono i repository dei programmi utili ====
+==== 2.1. Clono i repository dei programmi utili ====
 <pre>
 mkdir git
 cd git
@@ -23,19 +23,19 @@ git clone https://github.com/raspibo/CentRed.wiki.git
 git clone https://github.com/andymccurdy/redis-py.git
 </pre>
 
-==== 2.2 Installazione programmi utili ====
+==== 2.2. Installazione programmi utili ====
 <pre>
 sudo aptitude install checkinstall
 cd redis-py/
 sudo checkinstall python3 setup.py install
 </pre>
 
-==== 2.3 Installazione web server ====
+==== 2.3. Installazione web server ====
 <pre>
 sudo aptitude install nginx fcgiwrap
 </pre>
 
-===== 2.3.1 Configurazione web server =====
+===== 2.3.1. Configurazione web server =====
 
 '''Riferimenti:'''
 * http://wiki.nginx.org/Fcgiwrap
@@ -95,3 +95,13 @@ cd /var/www/
 apt-get install aria2
 aria2c http://dygraphs.com/1.1.0/dygraph-combined.js
 </pre>
+
+==== 4.1. Faccio un test ===
+
+Da un terminale mi collego in tunnel ssh (perche` "thermo" si trova fisicamente in un'altro luogo, in un'altra rete):
+<pre>
+ssh -L 8080:thermo:80 &lt;USERNAME&gt;@&lt;NO-IP.REMOTE.HOST&gt; -o ServerAliveInterval=60
+</pre>
+.. e ovviamente, nel broser digito: localhost:8080
+
+Non funziona.
