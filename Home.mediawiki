@@ -65,3 +65,15 @@ sudo mkdir -p /var/www/cgi-bin
 sudo ln -s /etc/nginx/sites-available/thermo /etc/nginx/sites-enabled/
 sudo invoke-rc.d nginx restart
 </pre>
+
+=== 3. Prima di continuare ===
+
+'''Clono "me stesso"'''
+
+<pre>
+cd ~/git
+git clone https://github.com/dave4th/Thermo.wiki.git
+git clone https://github.com/dave4th/Thermo.git
+</pre>
+
+=== 4. Inizio copie ThermoRed ===
