@@ -44,3 +44,13 @@ sudo aptitude install nginx fcgiwrap
 <pre>
 sudo cp /usr/share/doc/fcgiwrap/examples/nginx.conf /etc/nginx/fcgiwrap.conf
 </pre>
+
+Prima di modificare il file copiato in precedenza (fcgiwrap.conf), meglio reiniziare a ''riconfigurare'' il server.
+
+<pre>
+sudo rm /etc/nginx/sites-enabled/default
+sudo cp /etc/nginx/sites-available/default /etc/nginx/sites-available/thermo
+</pre>
+
+Modifico <tt>/etc/nginx/sites-available/thermo</tt>
+
