@@ -52,5 +52,16 @@ sudo rm /etc/nginx/sites-enabled/default
 sudo cp /etc/nginx/sites-available/default /etc/nginx/sites-available/thermo
 </pre>
 
-Modifico <tt>/etc/nginx/sites-available/thermo</tt>
+Modifico <tt>/etc/nginx/sites-available/thermo</tt>, per ora mi sono limitato a modificare:
+* root /var/www;
+e aggiungere:
+* # fast cgi support<br/>include /etc/nginx/fcgiwrap.conf;
 
+Modifico <tt>/etc/nginx/fcgiwrap.conf</tt>, per ora mi sono limitato a modificare:
+* root /var/www;
+
+<pre>
+sudo mkdir -p /var/www/cgi-bin
+sudo ln -s /etc/nginx/sites-available/thermo /etc/nginx/sites-enabled/
+sudo invoke-rc.d nginx restart
+</pre>
