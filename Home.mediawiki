@@ -77,3 +77,7 @@ git clone https://github.com/dave4th/Thermo.git
 </pre>
 
 === 4. Inizio copie ThermoRed ===
+
+Utilizzo "midnight commander" come root: <tt>sudo mc</tt> (durante la copia riassegnero` tutti i permessi a root e aggiungero il bit di eseguibile agli script in cgi-bin). Copiero` solamente i files ncessari (ovviamente), in sospeso mi rimane l'eseguibile principale "startred.py", sara` da modificare e probabilmente sara` meglio spostarlo, ma per ora lascio com'e`.
+
+ooops, ho trovato un'errore nel "git push" di CentRed ...
