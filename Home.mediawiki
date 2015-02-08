@@ -123,3 +123,10 @@ Correggere gli script per il funzionamento con i files di configurazione (lettur
 
 # Nella prima ipotesi, dovrebbe essere tutto semplice, ma rimarrebbe (forse) una struttura un po` rigida e difficilmente modificabile (?)
 # Nella seconda ipotesi, si dovrebbero semplificare tante cose, ma e` tutto, tutto, tutto .. da riscrivere (si salva poco)
+
+===== 4.3.1. Redis =====
+
+<pre>
+sudo su
+apt-get install redis-server
+</pre>
