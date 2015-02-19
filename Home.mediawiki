@@ -130,3 +130,38 @@ Correggere gli script per il funzionamento con i files di configurazione (lettur
 sudo su
 apt-get install redis-server
 </pre>
+
+=== 5. CGI Python Script ===
+
+Ho cominciato a scrivere un po` di software.
+
+Come prima cosa ho cercato di fare e manipolare via web un file "/var/www/conf/thermo.json" dove inserire i parametri per l'accesso al database Redis (predisponendolo per aggiunte future), al file ho assegnato user/group "www-data", cosi` che sia scrivibile da 'cgi-web-scripts', poi saranno da rivedere tutti gli attributi e i diritti di tutti i files (alla fine, prima cerchiamo di avere qualcosa di funzionante).
+
+Il contenuto del file "thermo.json":
+<pre>
+[
+    {
+        "name": "redis", 
+        "value": [
+            {
+                "name": "hostname", 
+                "value": "localhost"
+            }, 
+            {
+                "name": "port", 
+                "value": "6379"
+            }, 
+            {
+                "name": "db", 
+                "value": "0"
+            }, 
+            {
+                "name": "password", 
+                "value": ""
+            }
+        ]
+    }
+]
+</pre>
+
+Il resto dei parametri di configurazione sara` inserito all'interno del database di Redis.
