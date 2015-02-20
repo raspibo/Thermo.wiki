@@ -5,5 +5,7 @@
 :manuale
 :antigelo
 
+----
+
 ;thermo:function (string)
 :on/off/man
