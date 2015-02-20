@@ -1,0 +1,9 @@
+;temperature:setpoint (hash)
+:confort
+:giorno
+:notte
+:manuale
+:antigelo
+
+;thermo:function (string)
+:on/off/man
