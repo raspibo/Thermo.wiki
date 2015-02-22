@@ -37,3 +37,11 @@
 :out
 :tempadd
 :tempsub
+
+----
+
+;redis:server:message (hash)
+:hostname
+:port
+:database
+:password
