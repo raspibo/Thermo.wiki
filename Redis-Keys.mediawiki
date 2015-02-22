@@ -9,3 +9,31 @@
 
 ;thermo:function (string)
 :on/off/man
+
+----
+
+;thermo:graph (hash)
+:freqcheck
+:outtemp
+
+----
+
+;sensore:temperatura:* (string)
+:Descrizione del sensore
+
+----
+
+;temperature:cron:* (hash)
+:0
+:1
+:..
+:23
+
+----
+
+;thermo:pid (hash)
+:freqcheck
+:sensor
+:out
+:tempadd
+:tempsub
