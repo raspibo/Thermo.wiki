@@ -1,0 +1,9 @@
+Aggiunto nel "/boot/config.txt" per il modulo 1wire:
+
+<code>
+dtoverlay=w1-gpio,gpiopin=4
+</code>
+
+
+;Non ne sono ancora sicuro
+:ma ho notato un comportamento diverso, se aggiungo un sensore di temperatura "al volo" viene rilevato, mentre se lo tolgo non sparisce, precedentemente ricordo bene che "spariva" (perche` feci le prove).
