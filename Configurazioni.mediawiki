@@ -1,3 +1,5 @@
+== Raspberry Pi ==
+
 Aggiunto nel "/boot/config.txt" per il modulo 1wire:
 
 <code>
@@ -7,3 +9,18 @@ dtoverlay=w1-gpio,gpiopin=4
 
 ;Non ne sono ancora sicuro
 :ma ho notato un comportamento diverso, se aggiungo un sensore di temperatura "al volo" viene rilevato, mentre se lo tolgo non sparisce, precedentemente ricordo bene che "spariva" (perche` feci le prove).
+
+== Nginx ==
+
+Modificato alcuni accessi a directory e files nel file configurazione
+
+== /var/www ==
+
+Al monento ho sistemato cosi` i permessi ai files
+
+<pre>
+chown www-data:www-data /var/www
+cd /var/www
+chown :www-data -R .
+chown www-data archive
+</pre>
