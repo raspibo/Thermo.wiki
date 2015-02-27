@@ -7,9 +7,10 @@ dtoverlay=w1-gpio,gpiopin=4
 </code>
 
 
+<br/>
 ;Non ne sono ancora sicuro
-:ma ho notato un comportamento diverso, se aggiungo un sensore di temperatura "al volo" viene rilevato, mentre se lo tolgo non sparisce, precedentemente ricordo bene che "spariva" (perche` feci le prove).
-:NON e` vero, impiega solo un sacco di tempo ..
+:<del>ma ho notato un comportamento diverso, se aggiungo un sensore di temperatura "al volo" viene rilevato, mentre se lo tolgo non sparisce, precedentemente ricordo bene che "spariva" (perche` feci le prove).
+:NON e` vero, impiega solo un sacco di tempo ..</del>
 
 == Nginx ==
 
