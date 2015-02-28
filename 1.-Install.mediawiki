@@ -1,0 +1,8 @@
+== Raspbian ==
+
+<pre>
+sudo raspi-config
+sudo apt-get update
+sudo apt-get upgrade
+</pre>
+
