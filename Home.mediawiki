@@ -74,8 +74,8 @@ sudo invoke-rc.d nginx restart
 
 <pre>
 cd ~/git
-git clone https://github.com/dave4th/Thermo.wiki.git
-git clone https://github.com/dave4th/Thermo.git
+git clone https://github.com/raspibo/Thermo.wiki.git
+git clone https://github.com/raspibo/Thermo.git
 </pre>
 
 === 4. Inizio copie ThermoRed ===
