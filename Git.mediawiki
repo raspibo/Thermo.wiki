@@ -1,0 +1,9 @@
+Copiare i files nella directory 'git' per i commits e i push
+<pre>
+cd git/Thermo
+cp -varp --parents /var/www/ .
+cp -varp --parents /etc/rc.local .
+cp -varp --parents /etc/nginx/fcgiwrap.conf .
+cp -varp --parents /etc/nginx/sites-enabled/thermo .
+cp -varp --parents /etc/nginx/sites-available/thermo .
+</pre>
