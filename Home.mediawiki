@@ -4,6 +4,14 @@ Mentre "provo" un'installazione, trascrivo sul wiki http://www.raspibo.org/wiki/
 
 == Operazioni preliminari ==
 
+=== 1. Configurazione/preparazione Raspberry Pi ===
+
+<pre>
+sudo raspi-config
+sudo aptitude update
+sudo aptitude dist-upgrade
+</pre>
+
 === 2. Installazione pacchetti/programmi necessari ===
 
 ==== 2.1. Clono i repository dei programmi utili ====
