@@ -1,5 +1,7 @@
 Welcome to the Thermo wiki!
 
+Mentre "provo" un'installazione, trascrivo sul wiki http://www.raspibo.org/wiki/index.php/Thermo
+
 == Operazioni preliminari ==
 
 === 2. Installazione pacchetti/programmi necessari ===
