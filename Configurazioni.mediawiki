@@ -18,7 +18,7 @@ Modificato alcuni accessi a directory e files nel file configurazione
 
 == /var/www ==
 
-Al monento ho sistemato cosi` i permessi ai files
+Al momento ho sistemato cosi` i permessi ai files
 
 <pre>
 chown www-data:www-data /var/www
